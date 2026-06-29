@@ -16,7 +16,6 @@ At its simplest, divination is the extension of the senses, both those of the bo
 Evocation magic is the movement and empowerment of the physical world. This is the magic most tied to the physical world and tends to be flashier, with masters being able to infernos from a single spark or flood a room with a cup of water.
 *Common Damage Types:*
 - Fire
-- Cold
 - Slashing / Piercing / Bludgeoning
 
 ## Illusion

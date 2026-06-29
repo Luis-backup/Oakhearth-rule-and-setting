@@ -39,4 +39,6 @@ Everything else, the primal magic, magic that just happens and evades understand
 # Magic Jewels
 Precious stones can be used to store mana and spells.
 - obsidian and rubies: fire
-- 
+- tourmaline (because of its pyroelectric properties): lighting damage
+- opal and pearls: water magic
+- ect
