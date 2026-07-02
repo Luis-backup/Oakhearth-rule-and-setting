@@ -29,8 +29,24 @@ Sigils: From a real-world perspective, the spell sigils are based on real world 
 - The basic fire sigil reflects the real world recipe for black powder: the outermost circle that makes holds the rest of the circle represents carbon. Within the circle there is an octagon (sulfur) with circles at its points that tangentially touch the circle at each of its points. Within that octagon is another circle and within the inner most circle there is a upside-down y with a circle at each of its ends and at the bend (potassium nitrate)
 - Basic Ice spells look similar to snowflakes. the outermost  shape is an hexagon with circles at each point (two tightly connected H20). Within that octagon there is a ring of 6 tightly connected H20 molecules. the final shape is an inner most hexagon that represent more water molecules
 
+
 ## Miracles
-Spells granted by powerful non-mortal beings
+The following descriptions are written from a reader-perspective, and is not generally known or acknowledged within the setting. In fact, a lot of this would be considered insane or heretical by many people in the setting.
+ A Miracle caster does not draw upon their own personal mana reservoir in the same way as Arcane magician. Instead, their soul acts as a lens or resonator for a major source of mana. These large sources of mana are typically a god (lesser and minor) or an ideal. Note: gods are gods in the setting, but gods are, by the nature of the world, overflowing with mana. For sources like ideals, it is more like tapping into the Wild Magic that comes from the collective belief in something affecting the flow and shape of large pools of mana. 
+
+To actually be able to tap into these pools of mana, a person must, in a sense, be imprinted by this mana. In the cases of Gods and some warlock patrons, a person is literally chosen by the entity. 
+
+In other situations, a person experiences something pivotal (often traumatic), and during this event, their soul is in some way reshaped these mana sources. 
+
+There are of course rituals that purposely attempt to use this (though the actual specific mechanics are not known to them), and it is often unclear what leads them to work or fail on a given person.
+
+Examples:
+- a bandit nearly dies and is healed by a church and during their care that bandit swears to be faithful if they survive.
+- A teen lives in a druidic community. They have lived their whole life by those tenants and when the coming of age ceremony comes, their commitment to nature in that moment opens their soul to be infused with the inherit magic of nature
+
+**Dark Miracles**
+The difference between Miracles and Dark Miracles is purely observational and largely based on aesthetics and religious beliefs
+
 
 ## Wild Magic
 Everything else, the primal magic, magic that just happens and evades understanding 
