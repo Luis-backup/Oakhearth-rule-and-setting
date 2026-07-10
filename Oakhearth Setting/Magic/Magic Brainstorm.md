@@ -58,3 +58,37 @@ Precious stones can be used to store mana and spells.
 - tourmaline (because of its pyroelectric properties): lighting damage
 - opal and pearls: water magic
 - ect
+
+
+# Magic Classes
+
+```
+The following describe the average within a character class. Because magic reflects the user, it can affect the way that magic looks. For example, a Sorcerer's sigil may be almost indistinguishable from if they have built their skills using wizard learning techniques.
+```
+
+### Wizards
+Arcane caster
+- study magic like a science
+- sigils are clean and often geometrically perfect
+### Bard
+Arcane caster
+- While wizards "draw" their sigils, bards play their sigils into existence
+	- Because of this, bards can ignore the verbal and somatic aspect of spells as long as they can play their instrument
+- The leading theory is that the Bard's innate mana uses the tone or vibration of their instrument to resonate with creation, so hitting the right notes with the proper intent, creates the sigils.
+	- You can sing as you bardic instrument as long as you can sing and hit the notes.
+
+### Sorcerers
+Arcane caster
+- Sorcerers manipulate magic through intent. While Wizards know the *Shape* of magic, Sorcerers know the *Feeling* of magic
+- When sorceress cast magic, they do not need to know the sigil they are creating, the sigil forms as a by product of their. Because of this it is generally believed that Sorcerers were the first arcane casters and that the other arcane classes based their sigils on those naturally created by sorcerers
+- Wizard sigils tend to be very clean and geometrically perfect, but Sorcerer sigils tend to be more messy and natural:
+	- Metaphor: Sorcerer sigils are the antlers of a deer, while wizard sigils are a antlers carved from wood and painted. Both look intricate, but the way they are formed are different. However, they both are antlers, and the the average person could not tell the difference when looking at them
+
+### Clerics
+Miracle caster
+
+### Druid
+Miracle Caster
+
+### Warlock
+Can choose between being a Miracle caster or an Arcane caster (given power vs given knowledge)
